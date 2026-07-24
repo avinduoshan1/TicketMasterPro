@@ -6,3 +6,11 @@ obj/
 packages/
 node_modules/
 .env
+
+# Oversized WinForms designer resources (raw embedded background images, >100MB each).
+# Kept locally for the designer to work; not tracked in git. See project notes.
+TicketMasterPro/Dashboard.resx
+TicketMasterPro/CancelBookingForm.resx
+TicketMasterPro/AddMovieForm.resx
+TicketMasterPro/BookingForm.resx
+TicketMasterPro/LoginForm.resx
